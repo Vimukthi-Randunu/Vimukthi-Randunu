@@ -53,4 +53,4 @@ The goal is not the most complex solution. It is the right solution for the scal
 **X:** [@VimukthiRandunu](https://x.com/VimukthiRandunu)
 **LinkedIn:** [Vimukthi-Randunu](https://www.linkedin.com/in/Vimukthi-Randunu)
 
-*W.K.V.P Randunu — Kadawatha, Sri Lanka*
+*W.K.V.P Randunu — Colombo, Sri Lanka*
